@@ -1,0 +1,16 @@
+{
+  "name": "haptique-config",
+  "version": "1.0.0",
+  "description": "Configure devices for your Haptique RS90 and preview custom sequences before saving them to your account.",
+  "author": {
+    "name": "Cantata Communication Solutions",
+    "url": "https://cantatacs.com"
+  },
+  "logo": "assets/haptique-mobile-128.png",
+  "displayName": "Haptique config",
+  "suggestedPrompts": [
+    "Show my linked Haptique remotes.",
+    "Help me set up my TV.",
+    "Preview a Watch TV sequence for my RS90."
+  ]
+}

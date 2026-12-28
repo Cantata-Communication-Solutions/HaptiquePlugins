@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "rs90": {
+      "serverUrl": "https://mcp.haptique.io/mcp/owner"
+    }
+  }
+}
