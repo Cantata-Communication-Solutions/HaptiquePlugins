@@ -1,4 +1,4 @@
-# Haptique config
+# Haptique Config
 
 Connect an invited Haptique account to review an RS90 setup, check device compatibility, add TVs and preview sequences. The plugins connect to the hosted Haptique service with OAuth. Enter your credentials only on the Haptique sign-in page.
 

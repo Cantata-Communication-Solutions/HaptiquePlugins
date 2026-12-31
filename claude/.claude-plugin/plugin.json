@@ -1,13 +1,9 @@
 {
   "name": "haptique-config",
-  "version": "1.0.0",
-  "icon": "./assets/haptique-mobile.png",
+  "displayName": "Haptique Config",
+  "version": "1.0.1",
+  "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://www.cantatacs.com/privacy-policy",
-  "network": {
-    "hosts": [
-      "mcp.haptique.io"
-    ]
-  },
   "description": "Configure devices for your Haptique RS90 and preview custom sequences before saving them to your account.",
   "author": {
     "name": "Cantata Communication Solutions",
