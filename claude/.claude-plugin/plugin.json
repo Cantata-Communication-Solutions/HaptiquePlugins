@@ -1,6 +1,7 @@
 {
   "name": "haptique-config",
-  "version": "1.0.0",
+  "displayName": "Haptique Config",
+  "version": "1.0.1",
   "icon": "./assets/haptique-mobile.png",
   "privacyPolicyUrl": "https://www.cantatacs.com/privacy-policy",
   "network": {

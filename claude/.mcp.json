@@ -2,7 +2,7 @@
   "mcpServers": {
     "haptique-config": {
       "type": "http",
-      "url": "https://mcp.haptique.io/mcp/owner"
+      "url": "https://mcp.haptique.io/mcp"
     }
   }
 }
